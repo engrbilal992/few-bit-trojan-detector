@@ -1,0 +1,8 @@
+# Few-Bit Trojans in Quantized Object Detectors
+# Tested with Python 3.9 - 3.11. CPU is fine; a GPU is auto-used if present.
+torch>=2.0
+torchvision>=0.15
+ultralytics>=8.1
+pycocotools>=2.0
+numpy>=1.23
+matplotlib>=3.6

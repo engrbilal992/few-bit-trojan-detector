@@ -1,0 +1,14 @@
+# Auto-downloaded at runtime (no need to ship) — keeps the repo/zip small
+*.pt
+datasets/
+runs/
+
+# Python caches
+__pycache__/
+*.pyc
+
+# Not shipped in the code repo (submitted separately on LMS)
+Few_Bit_Trojan_Slides.pdf
+Few_Bit_Trojan_Slides.pptx
+Presentation_Guide.pdf
+Presentation_Guide.tex
